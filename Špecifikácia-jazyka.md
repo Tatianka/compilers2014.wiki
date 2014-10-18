@@ -81,7 +81,9 @@ Shortened version with only one statement following in then or else branch:
 <b>for</b> i <b>in</b> (start,end) <b>do</b> operation(i)       # e.g. i++, i--, i+2, i^2, i*10+12, ...
   statement
   statement
-
+</pre>
+Possible to write without `do` part, then it is `i++` by default
+<pre>
 <b>while</b> condition
   statement
   statement

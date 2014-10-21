@@ -140,4 +140,6 @@ autoSalon[0] = Skoda
 </pre>
 
 ## Memory management
-Declaration of variables can be written in an arbitrary block. The variable is valid during executing this block and then it is deleted. Variables in outermost block are global and they are deleted after executing whole program. The same holds for arrays (structures, tuples).
+Declaration of variables can be written in an arbitrary block. The variable is valid during executing this block and then it is deleted. Variables in outermost block are global and they are deleted after executing whole program.
+
+Deleting arrays (structures, tuples) is done by garbage collector.

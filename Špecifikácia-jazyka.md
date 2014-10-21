@@ -37,6 +37,7 @@ Keywords:
 ### array
 * `type[]` - 1-dimensional
 * `type[][]...[]` - n-dimensional
+
 Array `int a[][][]` has size 0. We can either resize it or use `push_back` function to add element. Resizing is possible to do with arbitrary prefix of dimensions. After this dimensions are set, we can define longer prefix or/and change already defined sizes. Syntax of resizing:
 <pre>
 int a[][][]

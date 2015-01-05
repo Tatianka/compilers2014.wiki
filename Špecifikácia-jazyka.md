@@ -32,7 +32,7 @@ Keywords:
 * one-line comment: #
 
 ## Types
-* `void`, `int`, `float`, `bool`, `string`
+* `void`, `int`, `float`, `bool`, `string`, `char`
 
 ### array
 * `type[]` - 1-dimensional
@@ -76,15 +76,17 @@ type varname = varname1
 
 ## If
 <pre>
-<b>if</b> condition
+<b>if</b> condition {
   statement
   statement
-<b>elif</b> condition
+}
+<b>elif</b> condition {
   statement
   statement
-<b>else</b>
+} <b>else</b> {
   statement
   statement
+}
 </pre>
 Shortened version with only one statement following in then or else branch:
 <pre>
@@ -94,42 +96,47 @@ Shortened version with only one statement following in then or else branch:
 
 ## Loop
 <pre>
-<b>for</b> i <b>in</b> (start,end) <b>do</b> operation(i)       # e.g. i++, i--, i+2, i^2, i*10+12, ...
+<b>for</b> i <b>in</b> (start,end) <b>do</b> operation(i) {      # e.g. i++, i--, i+2, i^2, i*10+12, ...
   statement
   statement
+}
 </pre>
 The result of `operation(i)` must be `int` and is assigned to `i`. Possible to write without `do` part, then it is `i++` by default. 
 <pre>
-<b>while</b> condition
+<b>while</b> condition {
   statement
   statement
+}
 
-<b>do</b>
+<b>do</b> {
   statement
   statement
-<b>while</b> condition
+} <b>while</b> condition
 </pre>
 
 ## Functions
 <pre>
-return_type FunctionName(type1 var1, type2 var2, ..., typeN varN)
+return_type FunctionName(type1 var1, type2 var2, ..., typeN varN) {
   statement
   statement
   return expression
+}
 </pre>
 
 ## Structures (optional)
 <pre>
-structure s
+structure s {
   type varname
   type varname
+}
 </pre>
 Examples of usage:
 <pre>
-<b>structure</b> car
+<b>structure</b> car {
   string name
   int year
   bool family
+}
 
 car Skoda
 Skoda.name = "GT474"
